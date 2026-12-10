@@ -1,0 +1,28 @@
+# 依赖
+node_modules/
+
+# Next.js 构建产物
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# 环境变量（包含密钥，绝对不要提交！只提交 .env.example）
+.env*
+!.env.example
+
+# Supabase CLI 本地文件
+supabase/.temp/
+supabase/.branches/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+npm-debug.log*
+.vercel/
+.claude/
+pgdata/
+*.dump
+*.backup

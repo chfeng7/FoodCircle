@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/*
+ * 设计主题：温暖、有食欲感。
+ * 颜色定义成 Tailwind 主题变量，组件里用 bg-cream、text-ink、bg-tomato 等类名。
+ */
+@theme {
+  --color-cream: #fdf8f3;      /* 页面背景：暖白 */
+  --color-paper: #ffffff;      /* 卡片背景 */
+  --color-ink: #2b2118;        /* 主文字：深咖啡 */
+  --color-ink-soft: #7a6a5c;   /* 次要文字 */
+  --color-line: #eee3d8;       /* 分割线 / 边框 */
+  --color-tomato: #e4572e;     /* 主色：番茄红（按钮、必吃） */
+  --color-tomato-dark: #c2441f;
+  --color-saffron: #f2a541;    /* 辅色：藏红花黄（中等分数） */
+  --color-basil: #4f8a4b;      /* 绿色（会再去） */
+  --color-charcoal: #5b5551;   /* 踩雷 */
+
+  --font-sans: "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+    system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --radius-card: 1.25rem;
+}
+
+html,
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  /* 防止 iOS 横屏时自动放大字体 */
+  -webkit-text-size-adjust: 100%;
+}
+
+/* 手机底部"安全区"（iPhone 的 Home 指示条）留白，底部按钮不被遮挡 */
+.pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
